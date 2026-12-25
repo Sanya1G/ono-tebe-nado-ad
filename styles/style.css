@@ -109,12 +109,16 @@ body {
 }
 .cover__button {
   z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content: center;
   border: 1px solid #fff;
   min-width: 256px;
   min-height: 51px;
   align-content: center;
   line-height: 1.25;
   text-align: center;
+  text-decoration:none;
 
 
 
@@ -181,9 +185,7 @@ text-decoration-style: solid;
 z-index:1;
 
 }
-.card__title_text {
-  text-transform: uppercase;
-}
+
 .card__text {
   font-size: 20px;
 z-index:1;
